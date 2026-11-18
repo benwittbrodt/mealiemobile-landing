@@ -38,7 +38,7 @@
   <main>
     <div class="privacy-wrap">
       <h1>Privacy Policy</h1>
-      <p class="privacy-meta">Last updated: October 30, 2026</p>
+      <p class="privacy-meta">Last updated: November 17, 2026</p>
 
       <p>MealieMobile is an iOS and iPadOS app for people who run their own <a href="https://mealie.io"
           target="_blank" rel="noopener">Mealie</a> recipe server. This policy covers the MealieMobile app, its
@@ -105,8 +105,8 @@
           your device and can show the step and recipe name on the Lock Screen, in the Dynamic Island, and on a paired
           Apple Watch. If you don't allow alarms, the app uses local notifications scheduled on your device instead.
           Nothing is sent to a push service.</li>
-        <li><strong>Background App Refresh</strong> lets the app sync your grocery list with Reminders while it's
-          closed, by contacting your Mealie server. You can turn it off in iOS Settings.</li>
+        <li><strong>Background App Refresh</strong> lets the app sync your grocery list with Reminders, and update the
+          Meal Plan widget, while it's closed, by contacting your Mealie server. You can turn it off in iOS Settings.</li>
       </ul>
 
       <h2>8. Siri &amp; Shortcuts</h2>
@@ -120,34 +120,50 @@
       <h2>10. Data on Your Device</h2>
       <p>The app keeps a few settings on your device, such as your display preferences, Reminders sync options, sync
         state, and your AI import choice. It also saves any running cook timers, including their step and recipe name.
-        Signing out cancels your timers and clears your AI import choice, and deleting the app removes all of these.
         Diagnostic logs are written to the device's own system log and are not sent anywhere.</p>
+      <ul>
+        <li><strong>Offline copies.</strong> So recipes work when your server can't be reached, the app saves copies of
+          the recipes you've opened, the recipe list, your meal plan, and recipe photos on your device, along with where
+          you were in cook mode.</li>
+        <li><strong>Meal Plan widget.</strong> The app saves the next two weeks of your meal plan (dates, meal types,
+          and recipe or note names) in storage shared only with its own widget, which displays it. The widget doesn't
+          connect to anything. iOS may show your widgets on your other Apple devices, such as Apple HomeView.</li>
+      </ul>
+      <p>Signing out deletes the offline copies and the widget's meal plan, cancels your timers, and clears your AI
+        import choice. Deleting the app removes everything it saved.</p>
 
-      <h2>11. This Website</h2>
+      <h2>11. Recipe Share Links</h2>
+      <p>When you tap <strong>Open for HomeView</strong> on a recipe, the app asks your Mealie server to create a share
+        link for that recipe (or reuses one it already has) and opens it in Safari so you can hand it off to Apple
+        HomeView. A share link is a Mealie feature: anyone who has the link can view that one recipe, without signing
+        in, until it expires after 30 days. The app creates a link only when you tap the button. You can see and delete
+        a recipe's share links in Mealie.</p>
+
+      <h2>12. This Website</h2>
       <p>This website uses no cookies, analytics, or tracking. It loads fonts from Google Fonts and the App Store
         badge from Apple, which receive the standard information any web request includes, such as your IP address.</p>
 
-      <h2>12. Data Sharing</h2>
+      <h2>13. Data Sharing</h2>
       <p>We do not sell, rent, or share data with anyone, because we never receive any. The only parties involved in
-        using the app are the operator of your Mealie server, any AI provider that server is set up to use, and Apple,
-        for Reminders, iCloud, Siri, and the App Store.</p>
+        using the app are the operator of your Mealie server, any AI provider that server is set up to use, Apple,
+        for Reminders, iCloud, Siri, and the App Store, and anyone who has a recipe share link you created (section 11).</p>
 
-      <h2>13. Data Retention &amp; Deletion</h2>
+      <h2>14. Data Retention &amp; Deletion</h2>
       <p>Your recipes, plans, and lists are kept on your Mealie server for as long as its operator keeps them. Signing
         out deletes the stored token from your device and, if the app created the token, revokes it on your server.
         Deleting the app removes its settings and sync records, but iOS may keep Keychain items after an app is deleted,
         so sign out first if you want the token gone. To delete data on your server, use Mealie itself or ask its
         administrator. We hold no copy of anything to delete.</p>
 
-      <h2>14. Children's Privacy</h2>
+      <h2>15. Children's Privacy</h2>
       <p>MealieMobile does not knowingly collect information from children under 13. It collects no personal
         information from users of any age.</p>
 
-      <h2>15. Changes to This Policy</h2>
+      <h2>16. Changes to This Policy</h2>
       <p>If we update this policy, the revised version will be posted at this URL with a new date. We can't notify
         you in the app, because we hold no contact information.</p>
 
-      <h2>16. Contact</h2>
+      <h2>17. Contact</h2>
       <p>Questions about this policy? Email <a href="mailto:support@mealiemobile.com">support@mealiemobile.com</a>.</p>
 
       <hr class="privacy-divider" />
