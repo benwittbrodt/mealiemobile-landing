@@ -1,5 +1,5 @@
 /* MealieMobile site. One style throughout: a printed cookbook page.
-   Solid brand orange, ink on white, serif headlines, ruled lists. */
+   Solid brand orange, ink on white, serif headlines, orange lead-ins. */
 
 :root {
   --orange: #E58325;       /* AccentColor from the app's asset catalog */
@@ -392,39 +392,37 @@ nav {
   margin-bottom: 48px;
 }
 
-/* Ruled list, like an ingredients column */
+/* Lists: an orange lead-in, then the detail in the same sentence */
 
-.ruled>div {
-  padding: 20px 0;
-  border-top: 1px solid var(--rule);
+.leads {
+  display: grid;
+  gap: 20px;
+  list-style: none;
 }
 
-.ruled>div:last-child {
-  border-bottom: 1px solid var(--rule);
-}
-
-.ruled dt {
-  font-weight: 600;
-  font-size: 18px;
-}
-
-.ruled dd {
-  margin-top: 4px;
+.leads li,
+.method p {
+  font-size: 19px;
+  line-height: 1.45;
   color: var(--ink-2);
+  text-wrap: pretty;
 }
 
-.ruled dd a {
+.section .leads li>strong:first-child,
+.section .method strong {
+  font-family: var(--serif);
+  font-size: 1.1em;
+  letter-spacing: -0.01em;
   color: var(--orange-ink);
 }
 
-.ruled-2 {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  column-gap: 96px;
+.leads a {
+  color: var(--orange-ink);
 }
 
-.ruled-2>div:nth-last-child(2) {
-  border-bottom: 1px solid var(--rule);
+.leads-2 {
+  grid-template-columns: 1fr 1fr;
+  gap: 32px 96px;
 }
 
 /* Cook mode */
@@ -441,18 +439,6 @@ nav {
   font-family: var(--serif);
   font-size: 24px;
   line-height: 1.4;
-}
-
-.cook-notes ul {
-  list-style: none;
-}
-
-.cook-notes li {
-  color: var(--ink-2);
-}
-
-.cook-notes li+li {
-  margin-top: 16px;
 }
 
 /* Plan and groceries share one row */
@@ -596,17 +582,6 @@ nav {
   font-size: 44px;
   line-height: 1;
   color: var(--orange-ink);
-}
-
-.method h3 {
-  font-size: 18px;
-  font-weight: 600;
-  line-height: 1.4;
-}
-
-.method p {
-  margin-top: 4px;
-  color: var(--ink-2);
 }
 
 .method+.fine {
@@ -806,7 +781,7 @@ footer {
   .split-5-7,
   .cook-notes,
   .pair,
-  .ruled-2 {
+  .leads-2 {
     column-gap: 56px;
   }
 }
@@ -832,12 +807,12 @@ footer {
   .split-7-5,
   .split-5-7,
   .cook-notes,
-  .ruled-2 {
+  .leads-2 {
     grid-template-columns: 1fr;
   }
 
-  .ruled-2>div:nth-last-child(2) {
-    border-bottom: 0;
+  .leads-2 {
+    row-gap: 20px;
   }
 
   .split-5-7 .media-crop {
@@ -948,6 +923,11 @@ footer {
   .sync-arrows {
     align-self: center;
     transform: rotate(90deg);
+  }
+
+  .leads li,
+  .method p {
+    font-size: 18px;
   }
 
   .method li,
