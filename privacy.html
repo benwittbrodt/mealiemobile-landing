@@ -3,42 +3,53 @@
 
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy Policy — MealieMobile</title>
-  <meta name="description" content="MealieMobile Privacy Policy — how your data is handled." />
+  <meta name="description"
+    content="MealieMobile Privacy Policy — how your data is handled." />
   <link rel="icon" href="mealie_icon.svg" type="image/svg+xml" />
   <link rel="icon" href="ios_icon.png" type="image/png" />
   <link rel="apple-touch-icon" href="ios_icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
 
-  <!-- NAV -->
-  <nav>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <nav aria-label="Main">
     <div class="container nav-inner">
       <a class="logo" href="index.html">
-        <img src="mealie_icon.svg" alt="" />
+        <img src="mealie_icon.svg" alt="" width="36" height="36" />
         <span>MealieMobile</span>
       </a>
       <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="support.html">Support</a>
+          <a href="index.html">Home</a>
+          <a href="support.html">Support</a>
       </div>
-      <a class="nav-cta" href="index.html#download" aria-label="Download MealieMobile on the App Store">
-        <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83"
-          alt="Download on the App Store" />
-      </a>
+      <a class="btn btn-small" href="https://apps.apple.com/us/app/mealiemobile/id6824922053">Get the app</a>
+      <details class="menu">
+        <summary aria-label="Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M4 8h16M4 16h16" />
+          </svg>
+        </summary>
+        <div class="menu-panel">
+          <a href="index.html">Home</a>
+          <a href="support.html">Support</a>
+        </div>
+      </details>
     </div>
   </nav>
 
-  <main>
-    <div class="privacy-wrap">
+  <main id="main">
+    <div class="doc">
       <h1>Privacy Policy</h1>
-      <p class="privacy-meta">Last updated: November 17, 2026</p>
+      <p class="doc-meta">Last updated: November 17, 2026</p>
 
       <p>MealieMobile is an iOS and iPadOS app for people who run their own <a href="https://mealie.io"
           target="_blank" rel="noopener">Mealie</a> recipe server. This policy covers the MealieMobile app, its
@@ -46,7 +57,7 @@
           The app talks only to the Mealie server you sign in to, and we, the developer, never receive anything you do in
           it.</strong></p>
 
-      <hr class="privacy-divider" />
+      <hr class="doc-divider" />
 
       <h2>1. Data We Collect</h2>
       <p>None. MealieMobile has no account with us, no analytics, no crash reporting, no advertising, and no
@@ -166,19 +177,22 @@
       <h2>17. Contact</h2>
       <p>Questions about this policy? Email <a href="mailto:support@mealiemobile.com">support@mealiemobile.com</a>.</p>
 
-      <hr class="privacy-divider" />
-      <p style="font-size:0.85rem; color: var(--text-3);">MealieMobile is an independent app and is not affiliated with
+      <hr class="doc-divider" />
+      <p class="fine">MealieMobile is an independent app and is not affiliated with
         or endorsed by the Mealie project. Apple Inc. is not responsible for the content of this privacy policy.</p>
     </div>
   </main>
 
   <footer>
-    <div class="container">
-      <a class="footer-logo" href="index.html">
-        <img src="mealie_icon.svg" alt="" />
-        <span>MealieMobile</span>
-      </a>
-      <p>Built by <a href="https://benwittbrodt.com" target="_blank">Ben Wittbrodt</a>, a fellow Mealie self-hoster.</p>
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="index.html">
+          <img src="mealie_icon.svg" alt="" width="36" height="36" />
+          <span>MealieMobile</span>
+        </a>
+        <p>Built by <a href="https://benwittbrodt.com" target="_blank" rel="noopener">Ben Wittbrodt</a>, a fellow Mealie
+          self-hoster.</p>
+      </div>
       <div class="footer-links">
         <a href="index.html">Home</a>
         <a href="support.html">Support</a>
@@ -186,6 +200,13 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    // Close the small-screen menu after a link in it is tapped
+    document.querySelector('.menu-panel').addEventListener('click', function () {
+      this.parentElement.open = false;
+    });
+  </script>
 
 </body>
 
